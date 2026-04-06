@@ -12,7 +12,7 @@ dependencies:
   flutter:
     sdk: flutter
 
-  cupertino_icons: ^1.0.8
+  cupertino_icons: ^1.0.9
   flutter_riverpod: ^2.6.1
   retrofit: ^4.9.2
   dio: ^5.9.0
