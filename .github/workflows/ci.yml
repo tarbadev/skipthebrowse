@@ -423,7 +423,7 @@ jobs:
           cd ../..
 
       - name: Upload to Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: skipthebrowse-web.tar.gz
         env:
@@ -466,7 +466,7 @@ jobs:
           rm -rf Payload
 
       - name: Upload to Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: skipthebrowse-ios.ipa
         env:
@@ -511,7 +511,7 @@ jobs:
           cd ../../../../../
 
       - name: Upload to Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: skipthebrowse-macos.zip
         env:
@@ -564,7 +564,7 @@ jobs:
           cd ../../../../../
 
       - name: Upload to Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: skipthebrowse-linux-x64.tar.gz
         env:
@@ -609,7 +609,7 @@ jobs:
           cd ../../../../../
 
       - name: Upload to Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: skipthebrowse-windows-x64.zip
         env:
@@ -672,7 +672,7 @@ jobs:
           echo "EOF" >> $GITHUB_OUTPUT
 
       - name: Create/Update Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           body: |
             ${{ steps.ai_notes.outputs.notes }}
